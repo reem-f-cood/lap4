@@ -22,7 +22,7 @@ import apps.usermodule.views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('books/', include ('apps.bookmodule.urls')),
-    
+    path('user/', include ('apps.usermodule.urls')),
     
 ]
  
